@@ -43,4 +43,4 @@ next-env.d.ts
 #secret api keys
 .env
 .env.local
-.env.example
+
